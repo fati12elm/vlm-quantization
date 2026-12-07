@@ -1,0 +1,14 @@
+# --- Colab / Kaggle (GPU NVIDIA) : mesures 8 bits / 4 bits avec bitsandbytes ---
+transformers
+accelerate
+bitsandbytes
+num2words
+datasets
+pillow
+pandas
+scipy
+matplotlib
+pyyaml
+tqdm
+gradio
+# + après : pip install pycocoevalcap --no-deps

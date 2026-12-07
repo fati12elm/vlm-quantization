@@ -1,0 +1,105 @@
+# ==========================================
+# Python virtual environments
+# ==========================================
+.venv/
+.venv-*/
+.venv_*/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE
+.vscode/
+.idea/
+
+# ==========================================
+# Confidential configuration
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.json
+kaggle.json
+secrets.toml
+
+# ==========================================
+# Dataset
+# ==========================================
+data/subset/
+data/raw/
+
+# ==========================================
+# Model weights
+# ==========================================
+models_mlx/
+models/
+checkpoints/
+.cache/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.pkl
+
+# ==========================================
+# Local backups and archives
+# ==========================================
+backups/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+
+# ==========================================
+# Demo media - local only
+# ==========================================
+demo/screenshots/
+demo/recordings/
+*.mov
+*.mp4
+*.avi
+*.mkv
+*.webm
+
+# ==========================================
+# Experimental results
+# Excluded until reviewed for publication
+# ==========================================
+results/
+
+# ==========================================
+# Executed notebooks with embedded images
+# Excluded until sanitized copies are prepared
+# ==========================================
+notebooks/*.ipynb
+
+# ==========================================
+# Logs and temporary files
+# ==========================================
+*.log
+*.tmp
+*.temp
+*.swp
+

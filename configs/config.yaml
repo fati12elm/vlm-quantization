@@ -1,0 +1,17 @@
+# Paramètres des expériences - Sujet 7 : VLMs légers
+seed: 42
+n_images: 500          # taille du sous-ensemble Flickr8k (le sujet conseille 500 à 2000)
+image_size: 512        # côté max des images (redimensionnement)
+max_tokens: 60
+caption_prompt: "Describe this image in one short sentence."
+n_judge_images: 100    # nombre d'images pour l'option B (200 items : 1 bonne + 1 mauvaise légende)
+
+# Deux petits VLMs à comparer (modifie-les si tu veux)
+models:
+  smolvlm:
+    hf_id: HuggingFaceTB/SmolVLM-500M-Instruct
+  qwen2vl:
+    hf_id: Qwen/Qwen2-VL-2B-Instruct
+
+# Niveaux de précision : fp16 (normale), 8bit, 4bit
+precisions: [fp16, 8bit, 4bit]

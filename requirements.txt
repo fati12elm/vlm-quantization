@@ -1,0 +1,13 @@
+# --- Mac (Apple Silicon) : développement, démo, mesures MLX ---
+mlx-vlm
+gradio
+datasets
+pillow
+pandas
+numpy
+scipy
+matplotlib
+pyyaml
+tqdm
+ipykernel
+# + après : pip install pycocoevalcap --no-deps   (métriques BLEU / ROUGE-L / CIDEr, pur Python)
