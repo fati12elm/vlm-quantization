@@ -1,0 +1,36 @@
+{
+    "notebook": "03_modeles_quantifies",
+    "models": 2,
+    "backends": 2,
+    "precision_levels": 3,
+    "caption_configurations": 12,
+    "quantized_configurations": 8,
+    "total_predictions": 6000,
+    "quantized_predictions": 4000,
+    "quantitative_figures": 11,
+    "qualitative_figures": 6,
+    "total_figures": 17,
+    "csv_tables": 5,
+    "qualitative_predictions": 36,
+    "best_caption_quality": {
+        "backend": "hf",
+        "model": "qwen2vl",
+        "precision": "4bit",
+        "CIDEr": 1.0138
+    },
+    "best_caption_latency": {
+        "backend": "mlx",
+        "model": "qwen2vl",
+        "precision": "4bit",
+        "seconds_per_image": 0.592
+    },
+    "best_memory_reduction": {
+        "backend": "hf",
+        "model": "qwen2vl",
+        "precision": "4bit",
+        "reduction_pct": 57.24
+    },
+    "new_inference": false,
+    "new_quantization": false,
+    "validation": "OK"
+}

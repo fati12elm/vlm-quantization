@@ -1,0 +1,21 @@
+{
+    "backend": "mlx",
+    "application": "Gradio",
+    "models": 2,
+    "precision_levels": 3,
+    "configurations": 6,
+    "images_tested": 1,
+    "total_tests": 18,
+    "caption_tests": 6,
+    "judge_tests": 12,
+    "technical_success_pct": 100.0,
+    "screenshots": 18,
+    "csv_files": 2,
+    "figures": 2,
+    "fastest_caption_configuration": {
+        "model": "qwen2vl",
+        "precision": "4bit",
+        "seconds": 0.54
+    },
+    "validation": "OK"
+}

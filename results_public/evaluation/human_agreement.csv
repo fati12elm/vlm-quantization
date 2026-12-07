@@ -1,0 +1,2 @@
+n_items,spearman,weighted_kappa,exact_agreement_pct,agreement_within_one_pct,mean_absolute_difference
+200,0.16714993453951152,0.19576574099532595,47.5,98.0,0.545

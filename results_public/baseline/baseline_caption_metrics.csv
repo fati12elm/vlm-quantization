@@ -1,0 +1,5 @@
+backend,model,precision,n,BLEU-4,ROUGE-L,CIDEr,s_per_item,peak_mem_gb
+hf,qwen2vl,fp16,500,0.2767,0.5488,0.896,0.851,4.49
+mlx,qwen2vl,fp16,500,0.2258,0.5131,0.691,1.088,5.21
+hf,smolvlm,fp16,500,0.1687,0.4624,0.605,1.301,1.47
+mlx,smolvlm,fp16,500,0.1661,0.4625,0.5982,0.74,2.13

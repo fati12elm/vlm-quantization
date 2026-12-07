@@ -1,0 +1,14 @@
+configuration,score_moyen_bonne,score_moyen_mauvaise,ecart
+Référence humaine,3.225,3.26,-0.0349999999999997
+smolvlm | HF | 4bit,5.0,5.0,0.0
+smolvlm | MLX | 8bit,4.97979797979798,4.93,0.049797979797980396
+smolvlm | HF | fp16,4.97979797979798,4.88,0.09979797979798022
+smolvlm | MLX | fp16,4.96,4.86,0.09999999999999964
+smolvlm | MLX | 4bit,4.98,4.683673469387755,0.29632653061224534
+smolvlm | HF | 8bit,4.83,4.5,0.33000000000000007
+qwen2vl | MLX | 4bit,2.96,2.47,0.48999999999999977
+qwen2vl | MLX | fp16,2.99,1.82,1.1700000000000002
+qwen2vl | MLX | 8bit,2.95,1.74,1.2100000000000002
+qwen2vl | HF | 4bit,3.92,1.49,2.4299999999999997
+qwen2vl | HF | fp16,3.96,1.34,2.62
+qwen2vl | HF | 8bit,3.97,1.26,2.71

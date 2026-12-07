@@ -1,0 +1,5 @@
+backend,model,platform,n,load_s,s_per_item,images_per_second,inference_duration_min,peak_mem_gb
+mlx,smolvlm,MacBook - Apple Silicon,500,1.63,0.74,1.3513513513513513,6.166666666666667,2.13
+mlx,qwen2vl,MacBook - Apple Silicon,500,3.0,1.088,0.9191176470588235,9.066666666666666,5.21
+hf,smolvlm,Google Colab - Tesla T4,500,14.0,1.301,0.7686395080707149,10.841666666666667,1.47
+hf,qwen2vl,Kaggle - Tesla T4,500,38.98,0.851,1.1750881316098707,7.091666666666667,4.49

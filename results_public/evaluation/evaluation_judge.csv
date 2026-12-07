@@ -1,0 +1,13 @@
+backend,model,precision,score_moyen_bonne,score_moyen_mauvaise,ecart,parse_ok
+mlx,qwen2vl,4bit,2.96,2.47,0.49,1.0
+mlx,qwen2vl,8bit,2.95,1.74,1.21,1.0
+mlx,qwen2vl,fp16,2.99,1.82,1.17,1.0
+mlx,smolvlm,4bit,4.98,4.68,0.3,0.99
+mlx,smolvlm,8bit,4.98,4.93,0.05,0.995
+mlx,smolvlm,fp16,4.96,4.86,0.1,1.0
+hf,qwen2vl,4bit,3.92,1.49,2.43,1.0
+hf,qwen2vl,8bit,3.97,1.26,2.71,1.0
+hf,qwen2vl,fp16,3.96,1.34,2.62,1.0
+hf,smolvlm,4bit,5.0,5.0,0.0,1.0
+hf,smolvlm,8bit,4.83,4.5,0.33,1.0
+hf,smolvlm,fp16,4.98,4.88,0.1,0.995

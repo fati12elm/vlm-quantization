@@ -1,0 +1,16 @@
+{
+    "notebook": "02_baseline",
+    "precision": "fp16",
+    "models": 2,
+    "backends": 2,
+    "configurations": 4,
+    "total_predictions": 2000,
+    "quantitative_figures": 5,
+    "qualitative_figures": 3,
+    "total_figures": 8,
+    "csv_tables": 3,
+    "qualitative_images": 3,
+    "qualitative_predictions": 12,
+    "new_inference": false,
+    "validation": "OK"
+}

@@ -1,0 +1,25 @@
+{
+    "dataset": "Flickr8k",
+    "seed": 42,
+    "configured_image_size": 512,
+    "total_images": 500,
+    "total_references": 2500,
+    "references_per_image": 5,
+    "missing_images": 0,
+    "corrupted_images": 0,
+    "invalid_references": 0,
+    "mean_width": 453.15,
+    "mean_height": 399.68,
+    "mean_image_size_kib": 73.19,
+    "total_image_size_mib": 35.74,
+    "mean_caption_length": 11.84,
+    "min_caption_length": 2,
+    "max_caption_length": 34,
+    "median_caption_length": 11.0,
+    "orientations": {
+        "Paysage": 335,
+        "Portrait": 160,
+        "Carré": 5
+    },
+    "validation": "OK"
+}
