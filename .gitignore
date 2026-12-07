@@ -103,3 +103,7 @@ notebooks/*.ipynb
 *.temp
 *.swp
 
+
+
+# Rapport local : droits des photographies à vérifier
+/report/Rapport_Final_Projet7_VLM_Quantization.pdf

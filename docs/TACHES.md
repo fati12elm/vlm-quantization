@@ -10,6 +10,8 @@
 
 **Classe :** C5 IA 2
 
+**Encadrant :** Mohammed El Hassouni
+
 **Matière :** Intelligence Artificielle Générative Visuelle
 
 **Sujet :** Quantification des modèles Vision-Language (VLM)
@@ -20,7 +22,7 @@
 
 | # | Tâche | Responsable(s) | Semaine | Statut |
 |---|---|---|---|---|
-| 1 | Création du dépôt, structure, README et .gitignore | El Mouhandiz Fatima Zahra | 1 | En cours |
+| 1 | Création du dépôt, structure, README et .gitignore | El Mouhandiz Fatima Zahra | 1 | Terminé |
 | 2 | Notebook 01 : préparation des données et fiche des données | El Mouhandiz Fatima Zahra | 1 | Terminé |
 | 3 | Notebook 02 : baseline SmolVLM fp16 | Yacoubi Rayane | 1 | Terminé |
 | 4 | Conversion 8/4 bits sur Mac avec MLX | El Mouhandiz Fatima Zahra | 2 | Terminé |
@@ -29,8 +31,8 @@
 | 7 | Métriques, tableaux, graphiques et notebook 04 | El Mouhandiz Fatima Zahra et Bahi Chama | 3 | Terminé |
 | 8 | Option B : notation humaine et corrélation de Spearman | Groupe | 3 | Terminé |
 | 9 | Application Gradio, tests et vidéo de démonstration | El Mouhandiz Fatima Zahra | 4 | Terminé |
-| 10 | Rapport de 6 à 8 pages | Groupe | 4 | À faire |
-| 11 | Soutenance de 10 minutes et diapositives | Groupe | 5 | À faire |
+| 10 | Rapport de 6 à 8 pages | Groupe | 4 | Terminé |
+| 11 | Soutenance de 10 minutes et diapositives | Groupe | 5 | Prévue ultérieurement |
 | 12 | Documentation technique et réflexion éthique | Groupe | 4 | Terminé |
 
 Les semaines correspondent au planning pédagogique initial.
@@ -80,7 +82,7 @@ Les travaux collectifs concernent :
 - L'interprétation des résultats de Spearman.
 - La réflexion éthique.
 - La préparation du rapport final.
-- La préparation de la présentation orale.
+- La préparation de la présentation orale, prévue ultérieurement.
 
 ## 5. Évaluation humaine
 
@@ -117,6 +119,8 @@ les jugements humains aux scores des modèles.
 | Fiche des données | Terminée |
 | Fiche des modèles | Terminée |
 | Réflexion éthique | Terminée |
+| Rapport scientifique final | 8 pages, PDF local |
+| Issues GitHub restantes | 11 clôturées, 0 ouverte |
 
 ## 7. Suivi du projet sur GitHub
 
@@ -129,13 +133,23 @@ dans les issues GitHub afin de faciliter :
 - La validation progressive des livrables.
 - La reproductibilité des expérimentations.
 
+### Bilan du suivi
+
+Les 11 issues restantes sont toutes clôturées.
+L'issue relative à la présentation a été supprimée,
+celle-ci étant prévue ultérieurement.
+
+Les semaines indiquées correspondent au planning
+pédagogique initial et non aux dates de création
+des commits et des issues.
+
 ## 8. Derniers livrables
 
-- [ ] Finalisation du README.md.
-- [ ] Vérification du fichier .gitignore.
-- [ ] Vérification finale de la structure du projet.
-- [ ] Publication du dépôt GitHub.
-- [ ] Rapport scientifique de 6 à 8 pages.
-- [ ] Présentation de soutenance de 10 minutes.
-- [ ] Répétition de la présentation orale.
+- [x] Finalisation du README.md.
+- [x] Vérification du fichier .gitignore.
+- [x] Vérification finale de la structure du projet.
+- [x] Synchronisation du dépôt GitHub privé.
+- [x] Rapport scientifique final de 8 pages.
+- Présentation de soutenance : prévue ultérieurement.
+- Répétition orale : prévue à l'approche de la soutenance.
 

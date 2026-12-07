@@ -43,7 +43,7 @@ les données et les prédictions expérimentales.
 | Année universitaire | 2026-2027 |
 | Sujet | Projet 7 — Quantification des VLMs |
 | Option principale | Option B — VLM as a Judge |
-| Encadrant | À compléter |
+| Encadrant | Mohammed El Hassouni |
 
 ### Réalisé par
 
@@ -730,9 +730,9 @@ sont exclus de la publication publique.
 | Démonstration interactive | Gradio | Terminé |
 | Vidéo courte | demo/demo_video.mov | Terminé |
 | Documentation | Fiches et réflexion éthique | Terminé |
-| Dépôt GitHub et issues | Publication et suivi | En cours |
-| Rapport de 6 à 8 pages | Dossier report/ | À finaliser |
-| Soutenance de 10 minutes | Présentation orale | À finaliser |
+| Dépôt GitHub et issues | Publication privée et suivi | Terminé |
+| Rapport de 6 à 8 pages | PDF final de 8 pages, conservé localement | Terminé |
+| Soutenance de 10 minutes | Présentation orale | Prévue ultérieurement |
 
 ## 19. Limites et réflexion éthique
 
@@ -843,3 +843,23 @@ et éthiques.
 
 **El Mouhandiz Fatima Zahra | Yacoubi Rayane | Bahi Chama**
 
+
+
+## État final du suivi GitHub
+
+- Dépôt GitHub synchronisé.
+- 11 issues restantes, toutes clôturées.
+- Aucune issue ouverte.
+- Rapport scientifique final de 8 pages réalisé avec Prism/LaTeX.
+- Présentation orale prévue ultérieurement, à l'approche de la soutenance.
+
+Le rapport final est conservé localement dans :
+
+`report/Rapport_Final_Projet7_VLM_Quantization.pdf`
+
+Le dépôt est actuellement privé.
+La redistribution des photographies et du rapport nécessite
+une vérification préalable des droits d'utilisation.
+
+La présentation de soutenance n'est pas incluse dans
+le périmètre actuellement finalisé.
